@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0d16">
+<title>Para ti — Un jardín que nunca se marchita</title>
+<meta name="description" content="Una pequeña película animada: un jardín infinito de flores, del atardecer a una noche de estrellas.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="experience">
+  <section class="portrait" id="portrait" aria-label="Animación de un jardín de flores">
+    <div class="garden" id="garden">
+      <canvas id="scene" width="630" height="750" aria-label="Jardín de flores animado con atardecer, luna y estrellas"></canvas>
+      <canvas id="scene3d" width="630" height="750" aria-hidden="true"></canvas>
+      <canvas id="effects" width="630" height="750" aria-hidden="true"></canvas>
+      <div class="film-grain"></div>
+      <div class="film-vignette"></div>
+      <div class="caption" id="caption"><span>A ella le encantan las flores...</span><small>Así que le hice un jardín<br>que nunca se marchita.</small></div>
+      <div id="ending" class="ending"><span>Para ti</span><div class="dedication" id="dedication">Te admiro demasiado,<br>Nunca te rindas.</div></div>
+      <div class="end-actions" id="endActions"><button id="endReplay" aria-label="Volver a reproducir">↻</button></div>
+    </div>
+    <section class="editor" aria-label="Código animado">
+      <div class="editor-bar"><div class="dots"><i></i><i></i><i></i></div><span>jardin.js</span><span class="lang">JavaScript</span></div>
+      <div class="code-body"><div class="lines" id="lineNumbers"></div><pre id="code" aria-hidden="true"></pre></div>
+      <div class="status"><span>● &nbsp; jardín de flores</span><span>UTF-8 &nbsp; · &nbsp; JavaScript</span></div>
+    </section>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div><input type="range" id="scrubber" aria-label="Posición de reproducción" min="0" max="26" step=".02" value="0"></div>
+  </section>
+  <div class="controls">
+    <button id="play" class="primary" aria-label="Pausar" title="Pausar"><svg viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg></button>
+    <button id="replay" aria-label="Reiniciar" title="Reiniciar"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 1 3 6.7M3 5v7h7"/></svg></button>
+    <span id="time">0:00 <span>/</span> 0:26</span>
+    <div class="control-spacer"></div>
+    <button id="toggleCode" class="code-toggle active" aria-label="Ocultar código" title="Mostrar u ocultar código"><svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-16L9 22"/></svg><span>Código</span></button>
+    <button id="fullscreen" aria-label="Pantalla completa" title="Pantalla completa"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+  </div>
+</main>
+<script src="garden3d.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
